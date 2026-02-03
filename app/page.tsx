@@ -29,11 +29,14 @@ export default function HomePage() {
       >
         <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
           <div className="flex items-center gap-3">
-            <div
-              className="w-10 h-10 rounded-xl flex items-center justify-center shadow-2xl transition-transform hover:scale-105"
-              style={{ backgroundColor: colors.primary }}
-            >
-              <Dumbbell className="text-white w-6 h-6" />
+            <div className="w-10 h-10 rounded-xl overflow-hidden shadow-2xl transition-transform hover:scale-105">
+              <Image
+                src="/images/logo.png"
+                alt="FitApp Logo"
+                width={40}
+                height={40}
+                className="w-full h-full object-cover"
+              />
             </div>
             <span
               className="text-2xl font-black italic tracking-tighter"
@@ -203,11 +206,14 @@ export default function HomePage() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-24 mb-32">
             <div>
               <div className="flex items-center gap-4 mb-10">
-                <div
-                  className="w-14 h-14 rounded-2xl flex items-center justify-center shadow-2xl"
-                  style={{ backgroundColor: colors.primary }}
-                >
-                  <Dumbbell className="text-white w-8 h-8" />
+                <div className="w-14 h-14 rounded-2xl overflow-hidden shadow-2xl">
+                  <Image
+                    src="/images/logo.png"
+                    alt="FitApp Logo"
+                    width={56}
+                    height={56}
+                    className="w-full h-full object-cover"
+                  />
                 </div>
                 <span
                   className="text-4xl font-black italic tracking-tighter"
