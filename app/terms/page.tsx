@@ -114,7 +114,7 @@ export default function TermsOfService() {
             <Section
               title="10. Contact Us"
               content="If you have any questions about these Terms, please contact us at:
-  Email: legal@fitapp.com"
+  Email: saimanideep.ch12345@gmail.com"
               colors={colors}
             />
           </div>

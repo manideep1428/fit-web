@@ -103,8 +103,7 @@ export default function PrivacyPolicy() {
             <Section
               title="7. Contact Us"
               content="If you have any questions about this Privacy Policy, please contact us at:
-  Email: privacy@fitapp.com
-  Support: help.fitapp.com"
+  Email: saimanideep.ch12345@gmail.com"
               colors={colors}
             />
           </div>

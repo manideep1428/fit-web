@@ -247,7 +247,7 @@ export default function HomePage() {
               </p>
             </div>
 
-            <div className="grid grid-cols-2 gap-16">
+            <div className="grid grid-cols-2 md:grid-cols-3 gap-16">
               <FooterColumn
                 title="Product"
                 links={["How it Works", "Download APK"]}
@@ -256,6 +256,11 @@ export default function HomePage() {
               <FooterColumn
                 title="Legal"
                 links={["Privacy", "Terms"]}
+                colors={colors}
+              />
+              <FooterColumn
+                title="Support"
+                links={["saimanideep.ch12345@gmail.com"]}
                 colors={colors}
               />
             </div>
@@ -329,9 +334,11 @@ function FooterColumn({ title, links, colors }: any) {
                       ? "/how-it-works"
                       : link === "Download APK"
                         ? "/download"
-                        : "#"
+                        : link.includes("@")
+                          ? `mailto:${link}`
+                          : "#"
               }
-              className="text-lg font-bold transition-colors hover:text-white"
+              className="text-base font-bold transition-colors hover:text-white break-all md:break-normal"
               style={{ color: colors.textSecondary }}
             >
               {link}
