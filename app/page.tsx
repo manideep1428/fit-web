@@ -102,41 +102,59 @@ export default function HomePage() {
             />
           </div>
 
-          <div className="relative z-10 max-w-7xl mx-auto px-6 w-full">
-            <div className="max-w-3xl">
-              <div className="inline-flex px-5 py-2 rounded-full border mb-8 bg-white/5 border-white/10 backdrop-blur-sm animate-in fade-in slide-in-from-bottom-4 duration-1000">
-                <span className="text-xs font-black uppercase tracking-[0.3em] text-white/60">
-                  The Premium Coaching Ecosystem
-                </span>
-              </div>
-              <h1 className="text-6xl md:text-8xl font-black mb-6 leading-[1.1] text-white animate-in fade-in slide-in-from-bottom-8 duration-1000 delay-200">
-                Dominate Your
-                <br />
-                <span style={{ color: colors.primary }}>Potential.</span>
-              </h1>
-              <p className="text-lg md:text-xl mb-10 leading-relaxed font-medium max-w-xl text-white/70 animate-in fade-in slide-in-from-bottom-12 duration-1000 delay-300">
-                Experience the next generation of boutique personal training.
-                Seamlessly bridging elite trainers with dedicated performers
-                through intelligent workflows.
-              </p>
+          <div className="relative z-10 max-w-7xl mx-auto px-6 w-full pt-20">
+            <div className="grid lg:grid-cols-2 gap-12 items-center">
+              <div className="max-w-3xl">
+                <div className="inline-flex px-5 py-2 rounded-full border mb-8 bg-white/5 border-white/10 backdrop-blur-sm animate-in fade-in slide-in-from-bottom-4 duration-1000">
+                  <span className="text-xs font-black uppercase tracking-[0.3em] text-white/60">
+                    The Premium Coaching Ecosystem
+                  </span>
+                </div>
+                <h1 className="text-6xl md:text-8xl font-black mb-6 leading-[1.1] text-white animate-in fade-in slide-in-from-bottom-8 duration-1000 delay-200">
+                  Dominate Your
+                  <br />
+                  <span style={{ color: colors.primary }}>Potential.</span>
+                </h1>
+                <p className="text-lg md:text-xl mb-10 leading-relaxed font-medium max-w-xl text-white/70 animate-in fade-in slide-in-from-bottom-12 duration-1000 delay-300">
+                  Experience the next generation of boutique personal training.
+                  Seamlessly bridging elite trainers with dedicated performers
+                  through intelligent workflows.
+                </p>
 
-              <div className="flex flex-col sm:flex-row gap-4 animate-in fade-in slide-in-from-bottom-16 duration-1000 delay-500">
-                <button
-                  onClick={handleAction}
-                  className="px-8 h-14 rounded-lg flex items-center justify-center gap-2 font-bold text-white transition-all hover:scale-105 shadow-2xl hover:shadow-orange-500/40"
-                  style={{
-                    background: `linear-gradient(to right, ${colors.primary}, ${colors.primaryLight})`,
-                  }}
-                >
-                  START TRAINING
-                  <ArrowRight className="w-5 h-5" />
-                </button>
-                <Link
-                  href="/download"
-                  className="px-8 h-14 rounded-lg border-2 border-white/20 flex items-center justify-center bg-white/5 text-white font-bold transition-all hover:bg-white/10"
-                >
-                  GET APK
-                </Link>
+                <div className="flex flex-col sm:flex-row gap-4 animate-in fade-in slide-in-from-bottom-16 duration-1000 delay-500">
+                  <button
+                    onClick={handleAction}
+                    className="px-8 h-14 rounded-lg flex items-center justify-center gap-2 font-bold text-white transition-all hover:scale-105 shadow-2xl hover:shadow-orange-500/40"
+                    style={{
+                      background: `linear-gradient(to right, ${colors.primary}, ${colors.primaryLight})`,
+                    }}
+                  >
+                    START TRAINING
+                    <ArrowRight className="w-5 h-5" />
+                  </button>
+                  <Link
+                    href="/download"
+                    className="px-8 h-14 rounded-lg border-2 border-white/20 flex items-center justify-center bg-white/5 text-white font-bold transition-all hover:bg-white/10"
+                  >
+                    GET APK
+                  </Link>
+                </div>
+              </div>
+
+              <div className="hidden lg:flex justify-center items-center">
+                <div className="relative w-[500px] h-[500px] animate-in fade-in zoom-in duration-1000 delay-500">
+                  <div
+                    className="absolute inset-0 rounded-full blur-[100px] opacity-20"
+                    style={{ backgroundColor: colors.primary }}
+                  />
+                  <Image
+                    src="/icon.png"
+                    alt="FitApp Logo Large"
+                    fill
+                    className="object-contain drop-shadow-[0_0_80px_rgba(255,87,34,0.4)] relative z-10"
+                    priority
+                  />
+                </div>
               </div>
             </div>
           </div>

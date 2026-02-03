@@ -19,6 +19,11 @@ export const metadata: Metadata = {
   title: "FitApp | Premium Coaching Ecosystem",
   description:
     "Experience the next generation of boutique personal training. Seamlessly bridging elite trainers with dedicated performers.",
+  icons: {
+    icon: "/icon.png",
+    shortcut: "/icon.png",
+    apple: "/icon.png",
+  },
 };
 
 export default function RootLayout({
